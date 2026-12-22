@@ -1,0 +1,15 @@
+C:\Users\admin\Desktop\04\bin\Debug\net10.0\Snake.exe
+C:\Users\admin\Desktop\04\bin\Debug\net10.0\Snake.deps.json
+C:\Users\admin\Desktop\04\bin\Debug\net10.0\Snake.runtimeconfig.json
+C:\Users\admin\Desktop\04\bin\Debug\net10.0\Snake.dll
+C:\Users\admin\Desktop\04\bin\Debug\net10.0\Snake.pdb
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\Snake.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\Snake.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\Snake.AssemblyInfo.cs
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\Snake.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\Snake.sourcelink.json
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\Snake.dll
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\refint\Snake.dll
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\Snake.pdb
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\Snake.genruntimeconfig.cache
+C:\Users\admin\Desktop\04\obj\Debug\net10.0\ref\Snake.dll
